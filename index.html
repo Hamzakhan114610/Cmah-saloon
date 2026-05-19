@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C'MAH Saloon & Spa | Premium Luxury Salon Dhoraji</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@200..800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme {
+                extend: {
+                    fontFamily: {
+                        playfair: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors {
+                        salonGold: '#C5A880',
+                        salonDark: '#121212',
+                        salonLight: '#FAF8F5',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .bg-blur-hero { backdrop-filter: blur(4px); }
+    </style>
+</head>
+<body class="font-sans bg-salonLight text-salonDark selection:bg-salonGold selection:text-white">
+
+    <!-- 1. Header / Navigation -->
+    <header class="fixed w-full top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="font-playfair text-2xl font-bold tracking-widest text-salonDark">
+                C'MAH <span class="text-salonGold text-sm block tracking-normal font-sans font-medium text-right -mt-1">SALOON & SPA</span>
+            </a>
+            <nav class="hidden md:flex space-x-8 font-medium text-sm tracking-wider uppercase">
+                <a href="#about" class="hover:text-salonGold transition-colors">About</a>
+                <a href="#services" class="hover:text-salonGold transition-colors">Services</a>
+                <a href="#testimonials" class="hover:text-salonGold transition-colors">Reviews</a>
+                <a href="#booking" class="hover:text-salonGold transition-colors">Book Appointment</a>
+            </nav>
+            <div>
+                <a href="#booking" class="bg-salonDark text-white px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-widest hover:bg-salonGold transition-all shadow-md">
+                    Book Now
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section class="relative h-screen flex items-center justify-center bg-cover bg-center pt-20" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1920&q=80');">
+        <div class="text-center text-white px-4 max-w-4xl">
+            <div class="flex items-center justify-center space-x-2 text-salonGold mb-4">
+                <div class="flex">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <span class="text-white text-sm font-semibold tracking-wider">4.9 Rated (68+ Reviews)</span>
+            </div>
+            <h1 class="font-playfair text-4xl sm:text-6xl md:text-7xl font-bold tracking-wide mb-6 leading-tight">
+                Where Luxury Meets Perfection
+            </h1>
+            <p class="text-gray-200 text-base sm:text-xl max-w-2xl mx-auto mb-10 font-light">
+                Experience premium hair care, advanced skincare, and editorial makeup customized exclusively for you in Dhoraji, Karachi.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#booking" class="bg-salonGold text-white px-8 py-4 rounded-full text-sm font-bold tracking-widest uppercase hover:bg-white hover:text-salonDark transition-all shadow-lg">
+                    Schedule via WhatsApp <i class="fab fa-whatsapp ml-2 text-lg"></i>
+                </a>
+                <a href="#services" class="border-2 border-white text-white px-8 py-4 rounded-full text-sm font-bold tracking-widest uppercase hover:bg-white hover:text-salonDark transition-all">
+                    Explore Services
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce text-white text-xl">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- 3. Mini About / Highlight Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-salonGold text-xs uppercase font-bold tracking-widest block mb-3">Premium Vibe</span>
+            <h2 class="font-playfair text-3xl sm:text-4xl font-bold mb-6 text-salonDark">Personalized Elegance By The Owner</h2>
+            <p class="text-gray-600 max-w-3xl mx-auto leading-relaxed text-base sm:text-lg">
+                Located in the heart of Dhoraji (near Jamal Noor Hospital), C'MAH Saloon is celebrated for its highly peaceful environment and professional staff. Our signature quality comes from our dedicated owner who personally ensures every transformation is nothing short of breathtaking.
+            </p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mt-12 max-w-4xl mx-auto">
+                <div class="p-4 border-r border-gray-100 last:border-0">
+                    <h3 class="text-3xl font-bold text-salonGold mb-1">4.9</h3>
+                    <p class="text-xs text-gray-500 uppercase tracking-wider">Google Rating</p>
+                </div>
+                <div class="p-4 border-r border-gray-100 last:border-0">
+                    <h3 class="text-3xl font-bold text-salonGold mb-1">100%</h3>
+                    <p class="text-xs text-gray-500 uppercase tracking-wider">Satisfied Clients</p>
+                </div>
+                <div class="p-4 border-r border-gray-100 last:border-0">
+                    <h3 class="text-3xl font-bold text-salonGold mb-1">Elite</h3>
+                    <p class="text-xs text-gray-500 uppercase tracking-wider">Dhoraji Standards</p>
+                </div>
+                <div class="p-4">
+                    <h3 class="text-3xl font-bold text-salonGold mb-1">Direct</h3>
+                    <p class="text-xs text-gray-500 uppercase tracking-wider">WhatsApp Confirm</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Signature Services Menu -->
+    <section id="services" class="py-20 bg-salonLight">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-salonGold text-xs uppercase font-bold tracking-widest block mb-3">Our Menu</span>
+                <h2 class="font-playfair text-3xl sm:text-4xl font-bold text-salonDark">Signature Treatments & Services</h2>
+                <div class="w-16 h-0.5 bg-salonGold mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=500&q=80" alt="Hydra Facial" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-4 right-4 bg-salonDark text-white text-xs px-3 py-1 rounded-full uppercase tracking-wider font-semibold">Popular</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-playfair text-xl font-bold mb-2 group-hover:text-salonGold transition-colors">Advanced Hydra Facial</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed mb-4">Deep cleansing, skin exfoliation, and advanced hydration formulas for an instant glass-skin glow.</p>
+                        <a href="#booking" class="text-xs font-bold uppercase tracking-widest text-salonGold hover:text-salonDark transition-colors">Book Treatment &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=500&q=80" alt="Nanoplastia" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-playfair text-xl font-bold mb-2 group-hover:text-salonGold transition-colors">Nanoplastia Hair Therapy</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed mb-4">Premium cellular hair restoration treatment that guarantees mirror-like shine and smooth, healthy tresses.</p>
+                        <a href="#booking" class="text-xs font-bold uppercase tracking-widest text-salonGold hover:text-salonDark transition-colors">Book Treatment &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=500&q=80" alt="Hair Dye" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-playfair text-xl font-bold mb-2 group-hover:text-salonGold transition-colors">Premium Hair Dye & Highlights</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed mb-4">Flawless color coverage and trendy ombre/balayage styling utilizing top global luxury color brands.</p>
+                        <a href="#booking" class="text-xs font-bold uppercase tracking-widest text-salonGold hover:text-salonDark transition-colors">Book Treatment &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=500&q=80" alt="Whitening Facial" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-playfair text-xl font-bold mb-2 group-hover:text-salonGold transition-colors">Whitening & Skin Brightening</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed mb-4">Specialized facial skin therapy designed to erase dark spots and boost structural fairness instantly.</p>
+                        <a href="#booking" class="text-xs font-bold uppercase tracking-widest text-salonGold hover:text-salonDark transition-colors">Book Treatment &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Real Customer Google Reviews -->
+    <section id="testimonials" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-salonGold text-xs uppercase font-bold tracking-widest block mb-3">Google Reviews</span>
+                <h2 class="font-playfair text-3xl sm:text-4xl font-bold text-salonDark">What Our Elite Clients Say</h2>
+                <div class="w-16 h-0.5 bg-salonGold mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-salonLight p-8 rounded-2xl shadow-sm border border-gray-50">
+                    <div class="text-salonGold mb-4 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm italic leading-relaxed mb-6">
+                        "I have an amazing experience in c,mah saloon. Outstanding staff and the owner is always there doing everything by herself 😍"
+                    </p>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-salonGold/30 flex items-center justify-center font-bold text-salonDark">R</div>
+                        <div>
+                            <h4 class="text-sm font-bold">Rajput Queen</h4>
+                            <p class="text-xs text-gray-400">Verified Google Local Guide</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-salonLight p-8 rounded-2xl shadow-sm border border-gray-50">
+                    <div class="text-salonGold mb-4 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm italic leading-relaxed mb-6">
+                        "I have taken nanoplastia along with hair dye. Its my second time & always treat my hair very well. Extremely satisfied."
+                    </p>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-salonGold/30 flex items-center justify-center font-bold text-salonDark">S</div>
+                        <div>
+                            <h4 class="text-sm font-bold">Saher Naviwala</h4>
+                            <p class="text-xs text-gray-400">Regular Premium Customer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-salonLight p-8 rounded-2xl shadow-sm border border-gray-50">
+                    <div class="text-salonGold mb-4 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm italic leading-relaxed mb-6">
+                        "It's clearly seen before after hair. My hair transformed. In very peaceful environment she did my relaxing treatment."
+                    </p>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-salonGold/30 flex items-center justify-center font-bold text-salonDark">H</div>
+                        <div>
+                            <h4 class="text-sm font-bold">Hoshiyar Gaming</h4>
+                            <p class="text-xs text-gray-400">Verified Client</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Real-Time WhatsApp Booking Form Section -->
+    <section id="booking" class="py-20 bg-salonDark text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80');"></div>
+        
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-12">
+                <span class="text-salonGold text-xs uppercase font-bold tracking-widest block mb-3">Instant Booking</span>
+                <h2 class="font-playfair text-3xl sm:text-4xl font-bold">Book Your Luxury Session</h2>
+                <p class="text-gray-400 mt-2 text-sm sm:text-base">Select your details below. Clicking confirm will instantly route your clean details straight to our WhatsApp!</p>
+            </div>
+
+            <form id="whatsappForm" onsubmit="sendBookingMessage(event)" class="bg-white text-salonDark p-8 sm:p-10 rounded-3xl shadow-2xl space-y-6">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-gray-500 mb-2">Your Full Name</label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 pl-4 flex items-center text-gray-400"><i class="fas fa-user"></i></span>
+                            <input type="text" id="clientName" required class="w-full bg-gray-50 border border-gray-100 rounded-xl py-3 pl-11 pr-4 text-sm focus:outline-none focus:ring-2 focus:ring-salonGold focus:bg-white transition-all" placeholder="e.g., Ayesha Khan">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-gray-500 mb-2">Select Service</label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 pl-4 flex items-center text-gray-400"><i class="fas fa-sparkles"></i></span>
+                            <select id="salonService" required class="w-full bg-gray-50 border border-gray-100 rounded-xl py-3 pl-11 pr-4 text-sm focus:outline-none focus:ring-2 focus:ring-salonGold focus:bg-white transition-all appearance-none cursor-pointer">
+                                <option value="" disabled selected>Choose a premium option</option>
+                                <option value="Advanced Hydra Facial">Advanced Hydra Facial</option>
+                                <option value="Nanoplastia Hair Therapy">Nanoplastia Hair Therapy</option>
+                                <option value="Premium Hair Dye / Highlights">Premium Hair Dye & Highlights</option>
+                                <option value="Whitening & Skin Brightening">Whitening & Brightening Facial</option>
+                                <option value="Bridal / Party Makeup Combo">Premium Bridal / Party Makeup</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-gray-500 mb-2">Preferred Date</label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 pl-4 flex items-center text-gray-400"><i class="fas fa-calendar-alt"></i></span>
+                            <input type="date" id="bookingDate" required class="w-full bg-gray-50 border border-gray-100 rounded-xl py-3 pl-11 pr-4 text-sm focus:outline-none focus:ring-2 focus:ring-salonGold focus:bg-white transition-all cursor-pointer">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold text-gray-500 mb-2">Preferred Time</label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 pl-4 flex items-center text-gray-400"><i class="fas fa-clock"></i></span>
+                            <input type="time" id="bookingTime" required class="w-full bg-gray-50 border border-gray-100 rounded-xl py-3 pl-11 pr-4 text-sm focus:outline-none focus:ring-2 focus:ring-salonGold focus:bg-white transition-all cursor-pointer">
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full bg-salonDark text-white py-4 rounded-xl font-bold uppercase tracking-widest text-xs hover:bg-salonGold hover:shadow-lg transition-all flex items-center justify-center space-x-2 shadow-md">
+                    <span>Confirm Booking Via WhatsApp</span>
+                    <i class="fab fa-whatsapp text-lg"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 7. Luxury Footer -->
+    <footer class="bg-neutral-950 text-gray-500 text-sm py-12 border-t border-neutral-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <p class="font-playfair text-lg text-white font-bold tracking-widest">C'MAH SALOON & SPA</p>
+                <p class="text-xs text-neutral-600 mt-1">Dhoraji, Gulshan-e-Iqbal, Karachi (Near Jamal Noor Hospital)</p>
+            </div>
+            <div class="flex space-x-6 text-xl text-neutral-400">
+                <a href="https://facebook.com" target="_blank" class="hover:text-salonGold transition-colors"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="hover:text-salonGold transition-colors"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/923332272357" target="_blank" class="hover:text-salonGold transition-colors"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <div class="text-xs text-neutral-600 text-center md:text-right">
+                <p>&copy; 2026 C'MAH Saloon. Designed & Powered by Hamza Dev.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Logic For WhatsApp Delivery -->
+    <script>
+        function sendBookingMessage(event) {
+            event.preventDefault();
+
+            // Form Fields Extraction
+            const name = document.getElementById('clientName').value;
+            const service = document.getElementById('salonService').value;
+            const date = document.getElementById('bookingDate').value;
+            const time = document.getElementById('bookingTime').value;
+
+            // Target Salon Official Number
+            const salonWhatsAppNumber = "923332272357"; 
+
+            // Text Formatter for Client WhatsApp Receipt
+            const message = `Hello C'MAH Saloon & Spa! ✨\n\nI would like to request an appointment via your website lookbook:\n\n👤 *Client Name:* ${name}\n💆‍♀️ *Service Requested:* ${service}\n📅 *Preferred Date:* ${date}\n⏰ *Preferred Time:* ${time}\n\nPlease confirm availability. Thank you!`;
+
+            // Routing Flow Direct API URL Delivery
+            const waUrl = `https://wa.me/${salonWhatsAppNumber}?text=${encodeURIComponent(message)}`;
+
+            // Open window tab
+            window.open(waUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
